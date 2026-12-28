@@ -2,6 +2,8 @@
 
 A universal, cross-AI concurrent orchestrator with a clean, **single-chat ChatGPT-style interface** where multi-step background tasks run inside expandable inline frames—and can be safely paused, steered, or approved at exact tool boundaries without interrupting your flow.
 
+> Full specification & roadmap: **[`docs/REQUIREMENTS.md`](./docs/REQUIREMENTS.md)**
+
 ---
 
 ## What Is This?
